@@ -46,7 +46,12 @@ I enjoy learning new technologies, solving coding problems, and building project
 </table>
 
 ---
+<h2 align="center">🔭 Open Source</h2>
 
+- **[Meshery](https://github.com/meshery/meshery/pulls?q=is%3Apr+author%3Aabhishek5127-hash+is%3Amerged)**: `mesheryctl` bug fixes and e2e tests
+- **[Apache Airflow](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3Aabhishek5127-hash)**: contributing fixes
+
+---
 <h3 align="center">⚙️ Technologies</h3>
 
 <div align="center">
